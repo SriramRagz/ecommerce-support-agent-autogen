@@ -1,0 +1,9 @@
+autogen-agentchat
+autogen-ext[openai]
+fastapi
+uvicorn
+streamlit
+pandas
+openpyxl
+python-dotenv
+requests
