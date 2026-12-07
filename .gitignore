@@ -1,5 +1,30 @@
+# Environment and secrets
 .env
 .venv/
+credentials.json
+token.json
+
+# Python
 __pycache__/
 *.py[cod]
+
+# macOS
 .DS_Store
+
+# Temporary and debug files
+cart_corrupted_backup.xlsx
+uvicorn_debug.log
+*.tmp
+
+# Streamlit secrets
+.streamlit/secrets.toml
+.streamlit/secrets/
+
+# Local backups and logs
+.DS_Store
+cart_corrupted_backup.xlsx
+uvicorn_debug.log
+
+# Local environment files
+.env.*
+!.env.example
